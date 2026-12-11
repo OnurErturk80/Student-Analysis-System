@@ -7,3 +7,4 @@ dist
 # KVKK: örnek dosyalar ve tasarım görselleri depoya girmez
 /ornekler/
 /tasarim/
+*.tsbuildinfo
